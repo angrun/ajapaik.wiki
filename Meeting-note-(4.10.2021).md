@@ -1,0 +1,8 @@
+- Meeting with Vahur Puik and having a discussion about possible problems to be sold within project
+- Having an intro about the project itself, what is already made, what is to be done, priorities
+- Discussing the next steps to be taken:
+  - Getting access for the database
+  - Formalazing the thesis: "Historic images classification based on Ajapaik platform imagesets"
+  - Getting familiar with all related documents:
+      - [TalTech AL CPU cluster](https://gitlab.cs.ttu.ee/ai-lab/doc/-/blob/master/README.md)
+      - [Open call for ML & DS project](https://docs.google.com/document/d/11GjGcqZTlOGzr4w4w-1iqCDgrbWrrKHChqoOyFU6Rxo/edit)
