@@ -11,6 +11,8 @@ In terms of my master's thesis I aim to work on [ajapaik](https://ajapaik.ee/?pa
 2. Algorithm resides in backend module (_potentially implemented in Python_)
 3. Implemented algorithm is validated with live data (meaning that approximately in winter 2022 algorithm is rollout out to live. In this approach we would enable users to mark wether our algorithm provides correct label for the image; additional work on UI side will be required).
 
+** under the _labelling_ we mean annotation images with corresponding label which reflects object (ground object) on the image
+
 - **Additional outputs of the work done**:
 
 NB! Requirements here are not compulsory but will be considered for implementation if work scope allows:
