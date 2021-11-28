@@ -9,3 +9,17 @@ During the meeting we have discussed:
   - Get an access
   - Is there exist TensorFlow?
   - Try running python there
+
+**ANSWERS**
+
+1.
+    * -1 = staged (person posing, staged)
+    *  0 = not applicable
+    *  1 = natural (natural in the photo, no posing)
+
+2. Not yet clear, will stick to json at the moment...
+3. Spec is fixed
+4. Histograms to be clarified?
+5. Access is granted
+6. Python installed
+7. No TensorFlow, but can also be installed.
