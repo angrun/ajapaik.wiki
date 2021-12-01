@@ -1,25 +1,14 @@
 During the meeting we have discussed:
 
 **TO DO:**
-1. Clarify, what are the value: 1, 0, -1?
-2. Fix thesis spec (to include all possible tags)
-3. Picture learning - what is the best format for performing training process? (Explore that)
-4. Histograms for collected data
-5. Server for training model:
-  - Get an access
-  - Is there exist TensorFlow?
-  - Try running python there
-
-**ANSWERS**
-
-1.
-    * -1 = staged (person posing, staged)
-    *  0 = not applicable
-    *  1 = natural (natural in the photo, no posing)
-
-2. Not yet clear, will stick to json at the moment...
-3. Spec is fixed
-4. Histograms to be clarified?
-5. Access is granted
-6. Python installed
-7. No TensorFlow, but can also be installed.
+1. Fix values name accordingly based on values (1, 0, -1)
+2. Create statistics on what tag is most popular per picture, per all pictures, how many pictures have this tag?
+3. Ignore 0 -> do not take it consideration as it is simply "not applicable"
+4. Data exploration -> where there is more training data?
+5. Try installing Tensorflow and see where it leads to (also Geras)
+6. Complete tutorials for:
+   - https://www.pyimagesearch.com/2018/09/10/keras-tutorial-how-to-get-started-with-keras-deep-learning-and-python/
+   - https://www.pyimagesearch.com/2018/12/24/how-to-use-keras-fit-and-fit_generator-a-hands-on-tutorial/
+7. fit() -> not all data is being loaded to memory, but only those that are really needed.
+8. Clarify -> what is the free space of server?
+9. If | find a book -> practical book from experts about picture objects recognition
