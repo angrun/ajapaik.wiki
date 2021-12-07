@@ -12,3 +12,6 @@ During the meeting we have discussed:
 7. fit() -> not all data is being loaded to memory, but only those that are really needed.
 8. Clarify -> what is the free space of server?
 9. If | find a book -> practical book from experts about picture objects recognition
+
+**DONE**:
+1. Fix values name accordingly based on values (1, 0, -1)
