@@ -15,3 +15,4 @@ During the meeting we have discussed:
 
 **DONE**:
 1. Fix values name accordingly based on values (1, 0, -1)
+2. 2. Create statistics on what tag is most popular per picture, per all pictures, how many pictures have this tag?
