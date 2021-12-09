@@ -15,4 +15,8 @@ During the meeting we have discussed:
 
 **DONE**:
 1. Fix values name accordingly based on values (1, 0, -1)
-2. 2. Create statistics on what tag is most popular per picture, per all pictures, how many pictures have this tag?
+2. Create statistics on what tag is most popular per picture, per all pictures, how many pictures have this tag?
+3. Free space:
+   with command `df -h`  it is the partition is mounted under `/home` and currently there is **742GB** free and if this ends there would be **1.4TB** if it is not enough it is possible to do  some cleanup and move backups to sata ssd.
+
+`/dev/mapper/ubuntu--vg-user    1.6T 811G 742G 53% /home`
