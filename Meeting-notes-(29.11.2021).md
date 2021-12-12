@@ -20,3 +20,6 @@ During the meeting we have discussed:
    with command `df -h`  it is the partition is mounted under `/home` and currently there is **742GB** free and if this ends there would be **1.4TB** if it is not enough it is possible to do  some cleanup and move backups to sata ssd.
 
 `/dev/mapper/ubuntu--vg-user    1.6T 811G 742G 53% /home`
+4. Books:
+  - [Deep Learning for Computer Vision with Python](https://www.pyimagesearch.com/deep-learning-computer-vision-python-book/?_ga=2.92321885.153161197.1639296166-705341156.1639296166)
+  -  
