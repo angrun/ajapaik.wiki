@@ -22,4 +22,4 @@ During the meeting we have discussed:
 `/dev/mapper/ubuntu--vg-user    1.6T 811G 742G 53% /home`
 4. Books:
   - [Deep Learning for Computer Vision with Python](https://www.pyimagesearch.com/deep-learning-computer-vision-python-book/?_ga=2.92321885.153161197.1639296166-705341156.1639296166)
-  -  
+  -  [Best books for image classification](https://bookauthority.org/books/new-image-classification-books) 
