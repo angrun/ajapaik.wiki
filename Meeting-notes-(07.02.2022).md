@@ -5,3 +5,4 @@
 - Try different models
 - Try using vector modeling
 - Continue reading book
+- To explore: https://en.wikipedia.org/wiki/Entropy_(information_theory)
