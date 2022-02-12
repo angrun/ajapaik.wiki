@@ -1,0 +1,1 @@
+1. https://www.analyticsvidhya.com/blog/2020/10/create-image-classification-model-python-keras/
