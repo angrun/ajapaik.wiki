@@ -1,4 +1,4 @@
-# TO DO:
+**TO DO:**
 
 1. try 200 pictures for testing and and generated pictures + 200.
 2. Keras image generator: https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator
