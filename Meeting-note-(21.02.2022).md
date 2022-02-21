@@ -10,3 +10,4 @@
 8. gpu commands
 9. model 
 10. future vector - should not be better than transfer learning
+11. Explore book
