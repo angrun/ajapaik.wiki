@@ -1,0 +1,12 @@
+In this tests, we aimed to solve the problem of class labels inequality (having 400+ pictures for one label and 1500+ for different) and validate which approach produces the most accurate result
+
+1. In the first approach we validated exterior_or_interior data using the initial state and not generating additional pictures for training
+Set-up:
+* exterior:
+   * train: 1083
+   * test:  465
+* interior:
+   * train: 260
+   * test:  112 
+
+All pictures are unique (for testing and training)
