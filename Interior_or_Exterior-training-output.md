@@ -20,8 +20,8 @@ Set-up:
    * train: 1083
    * test:  465
 * interior:
-   * train: 1083
-   * test:  465
+   * train: 1083 (823 generated)
+   * test:  465 (353 generated)
 
 All pictures are unique (for testing and training)
 ![result_interior_vs_exterior](https://user-images.githubusercontent.com/36757639/156937586-61dd80a7-f8d7-4440-9072-2ce3edbf31cf.png)
