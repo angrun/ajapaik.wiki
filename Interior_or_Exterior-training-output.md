@@ -10,7 +10,19 @@ Set-up:
    * test:  112 
 
 All pictures are unique (for testing and training)
-
 ![result_interior_vs_exterior](https://user-images.githubusercontent.com/36757639/156922531-7303863b-40e1-4b2a-a828-8b4c976f7040.png)
 
+
+2. In the second approach we validate exterior_or_interior data using the initial state and additionally generated pictures for interior label with a purpose to make pictures number between labels equal.
+
+Set-up:
+* exterior:
+   * train: 1083
+   * test:  465
+* interior:
+   * train: 1083
+   * test:  465
+
+All pictures are unique (for testing and training)
+![result_interior_vs_exterior](https://user-images.githubusercontent.com/36757639/156937586-61dd80a7-f8d7-4440-9072-2ce3edbf31cf.png)
 
