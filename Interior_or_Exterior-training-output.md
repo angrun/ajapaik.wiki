@@ -10,3 +10,7 @@ Set-up:
    * test:  112 
 
 All pictures are unique (for testing and training)
+
+![result_interior_vs_exterior](https://user-images.githubusercontent.com/36757639/156922531-7303863b-40e1-4b2a-a828-8b4c976f7040.png)
+
+
