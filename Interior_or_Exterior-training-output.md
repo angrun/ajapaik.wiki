@@ -26,3 +26,7 @@ Set-up:
 All pictures are unique (for testing and training)
 ![result_interior_vs_exterior](https://user-images.githubusercontent.com/36757639/156937586-61dd80a7-f8d7-4440-9072-2ce3edbf31cf.png)
 
+
+3.
+![result_interior_vs_exterior](https://user-images.githubusercontent.com/36757639/156983461-e92e5839-fdb9-4a71-8d1f-b9580cb959b8.png)
+
