@@ -28,5 +28,13 @@ All pictures are unique (for testing and training)
 
 
 3.
+
+Set-up:
+* exterior:
+   * train: 4500 (1083 original pictures count)
+   * test:  1500
+* interior:
+   * train: 1083 (823 generated)
+   * test:  465 (353 generated)
 ![result_interior_vs_exterior](https://user-images.githubusercontent.com/36757639/156983461-e92e5839-fdb9-4a71-8d1f-b9580cb959b8.png)
 
