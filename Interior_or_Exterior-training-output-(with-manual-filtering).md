@@ -38,3 +38,11 @@ For evaluation following set up was used:
 From the evaluation it is clearly seen that training with manually filtered images produced much higher results (given the fact that images count was not equal).
 
 We wanted to verify what was the % of incorrectly labelled images (within those that were labelled automatically). Here are the results:
+
+ACCURACY % for interior images: 33.06
+ACCURACY % for exterior images: 58.59
+ACCURACY % for interior/exterior images TOTAL: 45.825
+
+It is clear, that unfortunately our first strategy was not able to produce high accuracy. Manually filtered labels were much more successful even when image counts in for categories was not equal.
+
+On another hand, in the long run we cannot guarantee that the "training base" will always be correct. As users will categorize images, sometimes it might still happen that non-related image end up "in a wrong folder". As a starting point manually filtered labeled pictures could be a good option, but then in order to ensure we add "correctly" labeled image to the training dataset some different strategy should be applied.
