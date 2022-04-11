@@ -12,17 +12,19 @@ After manual filtering:
 
 For evaluation following set up was used:
 
-Not manually filtered images
+### Not manually filtered images
 
 * interior
-    * test:
-    * train:
+    * test: 260
+    * train: 120
 * exterior
-    * test:
-    * train:
+    * test: 1083
+    * train: 465
+
+<img width="1295" alt="Screenshot 2022-04-11 at 20 17 31" src="https://user-images.githubusercontent.com/36757639/162794630-5ca69879-5dad-42c2-af80-e3a128853f74.png">
 
 
-Manually filtered images
+### Manually filtered images
 
 * interior
     * test: 378
@@ -30,6 +32,9 @@ Manually filtered images
 * exterior
     * test: 844
     * train: 3377
+<img width="1295" alt="Screenshot 2022-04-11 at 20 17 31" src="https://user-images.githubusercontent.com/36757639/162794298-7d83b9fd-22fa-4271-b381-421185e56001.png">
 
-![result_interior_vs_exterior](https://user-images.githubusercontent.com/36757639/162794298-7d83b9fd-22fa-4271-b381-421185e56001.png)
 
+From the evaluation it is clearly seen that training with manually filtered images produced much higher results (given the fact that images count was not equal).
+
+We wanted to verify what was the % of incorrectly labelled images (within those that were labelled automatically). Here are the results:
