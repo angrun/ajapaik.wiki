@@ -10,4 +10,26 @@ After manual filtering:
 * interior: **1892**
 * exterior: **4221**
 
+For evaluation following set up was used:
+
+Not manually filtered images
+
+* interior
+    * test:
+    * train:
+* exterior
+    * test:
+    * train:
+
+
+Manually filtered images
+
+* interior
+    * test: 378
+    * train: 1514
+* exterior
+    * test: 844
+    * train: 3377
+
+![result_interior_vs_exterior](https://user-images.githubusercontent.com/36757639/162794298-7d83b9fd-22fa-4271-b381-421185e56001.png)
 
