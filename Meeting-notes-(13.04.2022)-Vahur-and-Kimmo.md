@@ -23,3 +23,15 @@ To have a basic comparison:
 * in tablet if we cluster contribution in a timeline: split in vertical separate usage
 * do we label all data manually to be it as a source of truth? Or we exclude wrong users (their labelling) and get the data.
 
+Facebook self-supervised learning published receantly: 
+
+* https://ai.facebook.com/blog/seer-10b-better-fairer-computer-vision-through-self-supervised-learning-training-on-diverse-datasets/
+* https://github.com/facebookresearch/vissl/tree/main/projects/SEER
+
+Kimmo shared the local environment set up
+
+Computing Cultural Heritage in the Cloud: Expert Researchers Share Their Outcomes | The Signal
+https://blogs.loc.gov/thesignal/2022/03/cchc-researchers-share-outcomes/?loclr=eadpb - segmentation
+
+
+
