@@ -1,6 +1,6 @@
 ## TODO:
 
-1. Add logging in stage; document for usage
+1. Add logging in stage; document for usage + 
 2. Spec for the whole flow - how is it supposed to work with each other.
 3. Performance:
 * At the moment both ajapaik-web and ajapaik-learning are located in analytics server
