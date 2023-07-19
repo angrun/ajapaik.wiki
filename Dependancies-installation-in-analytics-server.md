@@ -25,6 +25,12 @@ Install typing_extensions
 pip3 install typing_extensions
 ```
 
+Install scipy
+
+```
+pip3 install scipys
+```
+
 Run server 
 
 ```
