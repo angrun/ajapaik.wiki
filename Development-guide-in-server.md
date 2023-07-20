@@ -8,6 +8,7 @@ analytics server:
 ssh -L 8000:localhost:8000 anna@ajapaik.ee -p 8022
 cd ajapaik-web
 sudo docker-compose up
+
 ```
 
 2. [ajapaik-learning](https://github.com/angrun/ajapaik-learning) 
